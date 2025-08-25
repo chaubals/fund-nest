@@ -1,59 +1,111 @@
-# FundNest
+# 🏡 FundNest
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.1.
+> A modern mortgage planning application built with Angular
 
-## Development server
+**Status:** 🚧 In Development
 
-To start a local development server, run:
+## Overview
 
+FundNest is a comprehensive mortgage planning platform designed to simplify the home buying journey. The application provides users with real-time mortgage rates, personalized loan calculations, and intuitive planning tools to make informed decisions about their home financing.
+
+## ✨ Features
+
+- 🔐 **User Authentication** - Secure login and user management
+- 📊 **Live Mortgage Rates** - Real-time rate tracking and comparison
+- 🧮 **Mortgage Calculator** - Personalized loan calculations
+- 📈 **Planning Dashboard** - Visual tools for mortgage planning
+- 📱 **Responsive Design** - Optimized for all devices
+
+## 🛠️ Tech Stack
+
+- **Frontend:** Angular 19.2.1
+- **Language:** TypeScript
+- **Styling:** CSS/SCSS
+- **Build Tool:** Angular CLI
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18+)
+- npm or yarn
+- Angular CLI
+
+### Installation
+
+1. Clone the repository
+```bash
+git clone https://github.com/yourusername/fund-nest.git
+cd fund-nest
+```
+
+2. Install dependencies
+```bash
+npm install
+```
+
+3. Start the development server
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+4. Open your browser and navigate to `http://localhost:4200/`
 
-## Code scaffolding
+## 📝 Development
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Available Scripts
 
-```bash
-ng generate component component-name
+| Command | Description |
+|---------|-------------|
+| `ng serve` | Start development server |
+| `ng build` | Build for production |
+| `ng test` | Run unit tests |
+| `ng lint` | Lint code |
+| `ng generate component [name]` | Generate new component |
+
+### Project Structure
+
+```
+├── .vscode/           # VS Code configuration
+├── public/            # Static assets
+├── src/
+│   ├── app/
+│   │   ├── components/
+│   │   │   ├── layout/        # Layout component
+│   │   │   ├── login/         # Authentication components
+│   │   │   ├── master/        # Master components
+│   │   │   └── model/
+│   │   │       └── interface/ # TypeScript interfaces
+│   │   │           ├── apiResponse.ts
+│   │   │           └── login.ts
+│   │   └── Services/          # Business services and guards
+│   │       ├── auth.guard.ts
+│   │       └── user.service.ts
+│   ├── index.html
+│   ├── main.server.ts         # Server-side rendering entry
+│   ├── main.ts               # Application entry point
+│   ├── server.ts             # Express server configuration
+│   └── styles.css            # Global styles
+└── .gitignore
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 🎯 Planned Features
 
-```bash
-ng generate --help
-```
+- [ ] Advanced mortgage comparison tools
+- [ ] Integration with multiple rate providers
+- [ ] Document upload and management
+- [ ] Pre-approval tracking
+- [ ] Loan officer connections
+- [ ] Mobile app version
 
-## Building
+## 🤝 Contributing
 
-To build the project run:
+This is a personal project, but feedback and suggestions are welcome! Feel free to open an issue if you have ideas for improvements.
 
-```bash
-ng build
-```
+## 📄 License
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Running unit tests
+---
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+**Note:** This project is actively under development. Features and functionality may change as development progresses.
